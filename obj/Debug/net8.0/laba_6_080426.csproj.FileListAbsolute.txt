@@ -1,0 +1,17 @@
+G:\tests\obj\Debug\net8.0\laba_6_080426.csproj.AssemblyReference.cache
+G:\tests\obj\Debug\net8.0\laba_6_080426.GeneratedMSBuildEditorConfig.editorconfig
+G:\tests\obj\Debug\net8.0\laba_6_080426.csproj.CoreCompileInputs.cache
+G:\tests\obj\Debug\net8.0\laba_6_080426.sourcelink.json
+G:\tests\bin\Debug\net8.0\laba_6_080426.exe
+G:\tests\bin\Debug\net8.0\laba_6_080426.deps.json
+G:\tests\bin\Debug\net8.0\laba_6_080426.runtimeconfig.json
+G:\tests\bin\Debug\net8.0\laba_6_080426.dll
+G:\tests\bin\Debug\net8.0\laba_6_080426.pdb
+G:\tests\bin\Debug\net8.0\nunit.framework.dll
+G:\tests\bin\Debug\net8.0\nunit.framework.legacy.dll
+G:\tests\obj\Debug\net8.0\laba_6_0.DA979639.Up2Date
+G:\tests\obj\Debug\net8.0\laba_6_080426.dll
+G:\tests\obj\Debug\net8.0\refint\laba_6_080426.dll
+G:\tests\obj\Debug\net8.0\laba_6_080426.pdb
+G:\tests\obj\Debug\net8.0\laba_6_080426.genruntimeconfig.cache
+G:\tests\obj\Debug\net8.0\ref\laba_6_080426.dll

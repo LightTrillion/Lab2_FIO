@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "P4OFQCvzF+E=",
+  "success": true,
+  "projectFilePath": "G:\\tests\\laba_6_080426.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Vorobevev\\.nuget\\packages\\nunit\\4.6.0\\nunit.4.6.0.nupkg.sha512"
+  ],
+  "logs": []
+}

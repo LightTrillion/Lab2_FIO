@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\tests\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BFF8806-7535-4DA7-9465-669D75878DE6}|TriangleTests\\TriangleTests.csproj|g:\\tests\\triangletests\\processtrinagletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BFF8806-7535-4DA7-9465-669D75878DE6}|TriangleTests\\TriangleTests.csproj|solutionrelative:triangletests\\processtrinagletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30C09A4F-E8ED-43C9-8CE9-70D43F04DCBD}|laba_6_080426.csproj|g:\\tests\\processtrinagle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30C09A4F-E8ED-43C9-8CE9-70D43F04DCBD}|laba_6_080426.csproj|solutionrelative:processtrinagle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProcessTrinagleTests.cs",
+              "DocumentMoniker": "G:\\tests\\TriangleTests\\ProcessTrinagleTests.cs",
+              "RelativeDocumentMoniker": "TriangleTests\\ProcessTrinagleTests.cs",
+              "ToolTip": "G:\\tests\\TriangleTests\\ProcessTrinagleTests.cs",
+              "RelativeToolTip": "TriangleTests\\ProcessTrinagleTests.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAzwHwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T06:54:36.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProcessTrinagle.cs",
+              "DocumentMoniker": "G:\\tests\\ProcessTrinagle.cs",
+              "RelativeDocumentMoniker": "ProcessTrinagle.cs",
+              "ToolTip": "G:\\tests\\ProcessTrinagle.cs",
+              "RelativeToolTip": "ProcessTrinagle.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T06:54:34.926Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
